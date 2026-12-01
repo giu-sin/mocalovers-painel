@@ -362,7 +362,7 @@ var CAT=['#2E4A9E','#A87B2A','#3E9ACC','#B0522E'];
       '<div style="margin-top:12px"><a class="btn" href="#kit" style="text-decoration:none;display:inline-block">Ver o kit</a></div></div>'):'')+
     '<div class="card"><div class="sechead"><h3>Três leituras para a diretoria</h3><div class="psub">O que os números dizem sobre o programa</div></div>'+
       insight('O que ficou provado',[
-        '<b>A base é um ativo.</b> '+br(D.total)+' lovers cadastradas, quase 6x a meta, e '+br(D.aprovados)+' já aprovadas: uma audiência proprietária da marca, com alcance potencial de ~'+big(reach)+' seguidores somando Instagram e TikTok. As '+br(pipeline)+' que ainda não publicaram não são perda: são pipeline para os próximos desafios.',
+        '<b>A base é um ativo.</b> '+br(D.aprovados)+' lovers aprovadas na curadoria, '+f1(multApr)+'x a meta, de '+br(D.total)+' cadastradas: uma audiência proprietária da marca, com alcance potencial de ~'+big(reach)+' seguidores somando Instagram e TikTok. As '+br(pipeline)+' que ainda não publicaram não são perda: são pipeline para os próximos desafios.',
         '<b>A qualidade subiu com o tempo.</b> O Brigadeiro fechou com '+pct(DE[2].aprovados,DE[2].submissoes)+'% de aprovação e '+f1(DE[2].aprovados/DE[2].participantes)+' conteúdos por lover, o mais eficiente dos três.',
         '<b>Existe uma camada de embaixadoras.</b> '+br(CO.recorrentes)+' lovers voltaram em dois ou mais desafios e '+br(tres)+' fizeram os três. É recorrência orgânica, sem contrato.'
       ])+
@@ -420,7 +420,7 @@ var CAT=['#2E4A9E','#A87B2A','#3E9ACC','#B0522E'];
    '</div>'+
    '<div class="spacer"></div>'+
    '<div class="card"><div class="sechead"><h3>Inscrições por dia</h3><div class="psub">Desde '+DL.su.s+' · linha = média móvel de 7 dias</div></div><div class="chartbox lg"><canvas id="evsu"></canvas></div>'+
-     '<div class="mean">Entraram <b>'+br(sum(DL.su.c))+'</b> pessoas no total, <b>'+br(sum(DL.su.c.slice(-7)))+'</b> só nos últimos 7 dias. O recrutamento não desacelerou em nenhum momento do programa.</div></div>'+
+     '<div class="mean">Entraram <b>'+br(sum(DL.su.c))+'</b> pessoas no total, <b>'+br(sum(DL.su.c.slice(-7)))+'</b> só nos últimos 7 dias: <b>'+br(Math.round(sum(DL.su.c.slice(-7))/7))+'</b> por dia, contra <b>'+br(Math.round(sum(DL.su.c)/DL.su.c.length))+'</b> por dia na média do programa. O recrutamento desacelerou depois da onda de abertura.</div></div>'+
    '<div class="spacer"></div>'+
    '<div class="card"><div class="sechead"><h3>Novas lovers por dia de desafio</h3><div class="psub">Quando cada desafio trouxe gente nova para publicar</div></div><div class="chartbox lg"><canvas id="evnov"></canvas></div></div>';
 })();
